@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "batch_name": "hybrid_pilot_v1",
+  "batch_name": "hybrid_pilot_v2",
   "items": [
     {
       "slug": "mio_apose",
       "image": "pending/mio_apose.png",
       "pbr": true,
-      "max_faces": 32000,
+      "max_faces": 28000,
       "steps": 30,
       "octree_resolution": 320,
       "seed": 42
@@ -15,7 +15,7 @@
       "slug": "diaochan_apose",
       "image": "pending/diaochan_apose.png",
       "pbr": true,
-      "max_faces": 32000,
+      "max_faces": 28000,
       "steps": 30,
       "octree_resolution": 320,
       "seed": 42
@@ -24,7 +24,7 @@
       "slug": "lvbu_apose",
       "image": "pending/lvbu_apose.png",
       "pbr": true,
-      "max_faces": 32000,
+      "max_faces": 28000,
       "steps": 30,
       "octree_resolution": 320,
       "seed": 42
